@@ -127,7 +127,7 @@ if (($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST') {
                 <i class="fas fa-phone-alt"></i>
                 <div>
                     <div class="contact-info-label">Téléphone</div>
-                    <a href="tel:+261381506555">+261 38 15 065 55</a><br>
+                    <a href="tel:+261339078404">+261 33 90 784 04</a><br>
                     <a href="tel:+261345371276">+261 34 53 712 76</a>
                 </div>
             </div>
@@ -144,7 +144,7 @@ if (($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST') {
                 <i class="fab fa-whatsapp"></i>
                 <div>
                     <div class="contact-info-label">WhatsApp</div>
-                    <a href="https://wa.me/261345371276?text=<?php echo rawurlencode("Bonjour, je souhaite avoir des informations sur vos produits."); ?>" target="_blank" rel="noopener">Écrire sur WhatsApp</a>
+                    <a href="https://wa.me/261339078404?text=<?php echo rawurlencode("Bonjour, je souhaite avoir des informations sur vos produits."); ?>" target="_blank" rel="noopener">Écrire sur WhatsApp</a>
                 </div>
             </div>
 
