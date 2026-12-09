@@ -1,0 +1,37 @@
+/* =========================================
+   TOAST NOTIFICATIONS (inc/toast.js)
+   Partagé entre le site (shop.css) et l'admin (admin.css)
+   ========================================= */
+.toast-container {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.toast {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 260px;
+    max-width: 380px;
+    padding: 14px 18px;
+    border-radius: 10px;
+    color: #fff;
+    font-weight: 600;
+    font-size: 14px;
+    font-family: 'Segoe UI', sans-serif;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    animation: toastIn 0.3s ease;
+}
+.toast i { font-size: 18px; }
+.toast-success { background: #27ae60; border-left: 4px solid #1e8449; }
+.toast-error { background: #e74c3c; border-left: 4px solid #c0392b; }
+.toast-info { background: #3498db; border-left: 4px solid #2471a3; }
+.toast-hide { opacity: 0; transform: translateX(20px); transition: all 0.3s ease; }
+@keyframes toastIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
